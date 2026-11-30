@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <VRE_CowAngus.label>安格斯牛</VRE_CowAngus.label>
+  <VRE_CowAngus.description>安格斯牛是以强健体质和优质肉闻名的专门肉牛品种。它们比普通乳用牛壮实，能高效地把牧草转化为优质牛肉。它们不提供牛奶，但性情温顺、身体强健，是高效牧场的常见品种。</VRE_CowAngus.description>
+  <VRE_CowAngus.tools.1.label>头</VRE_CowAngus.tools.1.label>
+  <VRE_CowAngus.tools.2.label>左蹄</VRE_CowAngus.tools.2.label>
+  <VRE_CowAngus.tools.2.labelNoLocation>蹄</VRE_CowAngus.tools.2.labelNoLocation>
+  <VRE_CowAngus.tools.3.label>右蹄</VRE_CowAngus.tools.3.label>
+  <VRE_CowAngus.tools.3.labelNoLocation>蹄</VRE_CowAngus.tools.3.labelNoLocation>
+
+</LanguageData>

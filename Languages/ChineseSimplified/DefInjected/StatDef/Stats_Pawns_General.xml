@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <VRE_ManhunterOnDamageFactor.label>受伤后猎杀人类几率系数</VRE_ManhunterOnDamageFactor.label>
+  <VRE_ManhunterOnDamageFactor.description>动物受伤后发狂猎杀人类的几率乘数。</VRE_ManhunterOnDamageFactor.description>
+
+  <VRE_ManhunterOnTameFailFactor.label>驯服失败后猎杀人类几率系数</VRE_ManhunterOnTameFailFactor.label>
+  <VRE_ManhunterOnTameFailFactor.description>驯服失败后动物发狂猎杀人类的几率乘数。</VRE_ManhunterOnTameFailFactor.description>
+
+  <VRE_ManhunterOnDamageOffset.label>受伤后猎杀人类几率修正</VRE_ManhunterOnDamageOffset.label>
+  <VRE_ManhunterOnDamageOffset.description>动物受伤后发狂猎杀人类的几率修正值。</VRE_ManhunterOnDamageOffset.description>
+
+  <VRE_ManhunterOnTameFailOffset.label>驯服失败后猎杀人类几率修正</VRE_ManhunterOnTameFailOffset.label>
+  <VRE_ManhunterOnTameFailOffset.description>驯服失败后动物发狂猎杀人类的几率修正值。</VRE_ManhunterOnTameFailOffset.description>
+
+  <VRE_ManhunterOnRopingChance.label>套绳后猎杀人类几率</VRE_ManhunterOnRopingChance.label>
+  <VRE_ManhunterOnRopingChance.description>动物被套上牵绳后发狂猎杀人类的几率。</VRE_ManhunterOnRopingChance.description>
+
+  <VRE_HungerRateFactor.label>饥饿速度系数</VRE_HungerRateFactor.label>
+  <VRE_HungerRateFactor.description>动物饥饿速度的乘数。</VRE_HungerRateFactor.description>
+
+  <VRE_RoamMTBFactor.label>游荡间隔系数</VRE_RoamMTBFactor.label>
+  <VRE_RoamMTBFactor.description>动物两次游荡之间的间隔乘数。</VRE_RoamMTBFactor.description>
+
+  <VRE_MilkYieldFactor.label>产奶量系数</VRE_MilkYieldFactor.label>
+  <VRE_MilkYieldFactor.description>动物产奶量的乘数。</VRE_MilkYieldFactor.description>
+
+  <VRE_MilkIntervalOffset.label>产奶间隔修正</VRE_MilkIntervalOffset.label>
+  <VRE_MilkIntervalOffset.description>动物产奶间隔的修正值，以天为单位。</VRE_MilkIntervalOffset.description>
+  <VRE_MilkIntervalOffset.formatString>{0}天</VRE_MilkIntervalOffset.formatString>
+
+  <VRE_WoolYieldFactor.label>产毛量系数</VRE_WoolYieldFactor.label>
+  <VRE_WoolYieldFactor.description>动物产毛量的乘数。</VRE_WoolYieldFactor.description>
+
+  <VRE_WoolIntervalFactor.label>剪毛间隔系数</VRE_WoolIntervalFactor.label>
+  <VRE_WoolIntervalFactor.description>动物产毛间隔的乘数。</VRE_WoolIntervalFactor.description>
+
+  <VRE_AdditionalButcherProductsFactor.label>额外屠宰产物产量系数</VRE_AdditionalButcherProductsFactor.label>
+  <VRE_AdditionalButcherProductsFactor.description>额外屠宰产物数量的乘数。</VRE_AdditionalButcherProductsFactor.description>
+
+  <VRE_EggIntervalFactor.label>产蛋间隔系数</VRE_EggIntervalFactor.label>
+  <VRE_EggIntervalFactor.description>动物产蛋间隔的乘数。</VRE_EggIntervalFactor.description>
+
+  <VRE_EggYieldOffset.label>产蛋量修正</VRE_EggYieldOffset.label>
+  <VRE_EggYieldOffset.description>动物每次产蛋数量的修正值。</VRE_EggYieldOffset.description>
+
+</LanguageData>

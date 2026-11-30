@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <VRE_CowWooly.label>绒毛牛</VRE_CowWooly.label>
+  <VRE_CowWooly.description>被毛蓬松的专门牛种，以厚实保暖的毛著称。它们产奶极少，却能稳定产毛，很适合以纺织为主的牧场。</VRE_CowWooly.description>
+  <VRE_CowWooly.tools.1.label>头</VRE_CowWooly.tools.1.label>
+  <VRE_CowWooly.tools.2.label>左蹄</VRE_CowWooly.tools.2.label>
+  <VRE_CowWooly.tools.2.labelNoLocation>蹄</VRE_CowWooly.tools.2.labelNoLocation>
+  <VRE_CowWooly.tools.3.label>右蹄</VRE_CowWooly.tools.3.label>
+  <VRE_CowWooly.tools.3.labelNoLocation>蹄</VRE_CowWooly.tools.3.labelNoLocation>
+
+</LanguageData>

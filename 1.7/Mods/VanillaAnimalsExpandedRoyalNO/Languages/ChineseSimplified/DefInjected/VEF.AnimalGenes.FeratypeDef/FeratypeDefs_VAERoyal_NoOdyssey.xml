@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <VRE_Peacock.description>华美威严的王室鸟类，经过基因改造，会将灵能赋予它们亲昵蹭过的人。</VRE_Peacock.description>
+  <VRE_Peacock.label>孔雀</VRE_Peacock.label>
+
+  <VRE_Quail.description>专供王室食用的家禽。鹌鹑肉鲜嫩多汁，足以让任何一餐都变成盛宴。</VRE_Quail.description>
+  <VRE_Quail.label>鹌鹑</VRE_Quail.label>
+
+  <VRE_Swan.description>天鹅是体型最大的飞鸟之一。它们会用花朵筑起美丽的巢，因此常被王室饲养。</VRE_Swan.description>
+  <VRE_Swan.label>天鹅</VRE_Swan.label>
+
+</LanguageData>

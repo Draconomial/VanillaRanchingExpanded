@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <VRE_AnimalTrough.label>动物饲料槽</VRE_AnimalTrough.label>
+  <VRE_AnimalTrough.description>动物饲料槽可存放干草、粗饲料等动物饲料。槽内物品不会影响房间美观度，即使放在室外也不会因露天而损耗。殖民者会把饲料补充到设定的营养量。</VRE_AnimalTrough.description>
+
+</LanguageData>

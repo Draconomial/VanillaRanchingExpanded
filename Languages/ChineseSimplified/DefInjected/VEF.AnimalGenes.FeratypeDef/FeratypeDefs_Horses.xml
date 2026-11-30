@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <VRE_Horse.description>普通马是长鬃短毛的大型食草动物。它们擅长驮运，但需要一定的照料。</VRE_Horse.description>
+  <VRE_Horse.label>马</VRE_Horse.label>
+
+  <VRE_HorseArabian.description>适应沙漠的马种，以速度、智力和卓越的耐力著称。高速度需要以更快的代谢来维持。</VRE_HorseArabian.description>
+  <VRE_HorseArabian.label>阿拉伯马</VRE_HorseArabian.label>
+
+  <VRE_HorseDraft.description>体格魁梧、力量强大的马类品种，专为重载驮运和劳动而选育。它们的体型和载重在马种中首屈一指，但步伐缓慢，耗料量也大。</VRE_HorseDraft.description>
+  <VRE_HorseDraft.label>挽马</VRE_HorseDraft.label>
+
+  <VRE_HorseKonik.description>体型紧凑但极为强健的马种，保有原始的强健体质和出色的抗病能力。在严酷环境中，仅靠少量牧草就能生存。</VRE_HorseKonik.description>
+  <VRE_HorseKonik.label>科尼克马</VRE_HorseKonik.label>
+
+  <VRE_Donkey.description>普通驴善于在崎岖地形和干旱气候下劳作。它们比马小、比马慢，但代谢较慢、性情温和且体质强健，是省心而高效的驮兽。</VRE_Donkey.description>
+  <VRE_Donkey.label>驴</VRE_Donkey.label>
+
+  <VRE_Mule.description>马与驴杂交产生的不育后代，耐力出色，抗病力强。杂交优势使骡成为极可靠的驮兽。</VRE_Mule.description>
+  <VRE_Mule.label>骡</VRE_Mule.label>
+
+</LanguageData>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <VRE_Alpaca.description>羊驼是与美洲驼近缘的中型有蹄动物，通常因其柔软而保暖的毛被饲养。</VRE_Alpaca.description>
+  <VRE_Alpaca.label>羊驼</VRE_Alpaca.label>
+
+  <VRE_Cassowary.description>体型大、不会飞、羽毛鲜艳的鸟类。</VRE_Cassowary.description>
+  <VRE_Cassowary.label>鹤鸵</VRE_Cassowary.label>
+
+  <VRE_Chicken.description>最常见的传统家禽，主要为获取蛋和肉而饲养。</VRE_Chicken.description>
+  <VRE_Chicken.label>鸡</VRE_Chicken.label>
+
+  <VRE_Dromedary.description>适应干旱环境的大型陆生哺乳动物，自古便被驯养。它们的皮革特别能隔绝沙漠的热气，奶也很有营养。</VRE_Dromedary.description>
+  <VRE_Dromedary.label>单峰骆驼</VRE_Dromedary.label>
+
+  <VRE_Duck.description>十分常见的家禽，野外也有分布，常因肉质鲜美而饲养。</VRE_Duck.description>
+  <VRE_Duck.label>鸭</VRE_Duck.label>
+
+  <VRE_Emu.description>腿长而不会飞的大型鸟类，好奇而适应力强，但脾气出了名地差。</VRE_Emu.description>
+  <VRE_Emu.label>鸸鹋</VRE_Emu.label>
+
+  <VRE_Goat.description>山羊天生好奇，是人类驯养的家畜中最友善的动物之一。</VRE_Goat.description>
+  <VRE_Goat.label>山羊</VRE_Goat.label>
+
+  <VRE_Ostrich.description>体型最大的未改造鸟类，以奔跑迅速、蛋大和踢击有力而闻名。</VRE_Ostrich.description>
+  <VRE_Ostrich.label>鸵鸟</VRE_Ostrich.label>
+
+  <VRE_Goose.description>人类驯养的家禽，主要提供鹅蛋和鹅肉。</VRE_Goose.description>
+  <VRE_Goose.label>鹅</VRE_Goose.label>
+
+  <VRE_Turkey.description>矮胖而不会飞的鸟类，以滑稽的咯咯叫声著称。它们很早就已被驯养，野外也有分布。</VRE_Turkey.description>
+  <VRE_Turkey.label>火鸡</VRE_Turkey.label>
+
+  <VRE_Boomalope.description>为生产化学品而创造的动物，背上长有装满挥发性化学品的大囊。</VRE_Boomalope.description>
+  <VRE_Boomalope.label>爆炸羊</VRE_Boomalope.label>
+
+</LanguageData>

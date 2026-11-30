@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <VRE_CowZebu.label>瘤牛</VRE_CowZebu.label>
+  <VRE_CowZebu.description>原产于炎热地区的强健牛种，背上有隆起的肉峰。瘤牛外形独特、性情刚烈，十分适应干旱环境，但野性较强，需要严加管理。</VRE_CowZebu.description>
+  <VRE_CowZebu.tools.1.label>头</VRE_CowZebu.tools.1.label>
+  <VRE_CowZebu.tools.2.label>左蹄</VRE_CowZebu.tools.2.label>
+  <VRE_CowZebu.tools.2.labelNoLocation>蹄</VRE_CowZebu.tools.2.labelNoLocation>
+  <VRE_CowZebu.tools.3.label>右蹄</VRE_CowZebu.tools.3.label>
+  <VRE_CowZebu.tools.3.labelNoLocation>蹄</VRE_CowZebu.tools.3.labelNoLocation>
+
+</LanguageData>

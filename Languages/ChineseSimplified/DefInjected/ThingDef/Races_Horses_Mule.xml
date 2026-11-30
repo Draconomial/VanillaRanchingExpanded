@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <VRE_Mule.label>骡</VRE_Mule.label>
+  <VRE_Mule.description>驴与马杂交产生的强健动物。骡以耐力、安静的性情和不屈不挠著称，既有马的力量和载重能力，也有驴的耐劳、温顺和易于照料。\n\n远行队成员可以骑骡赶路，提高队伍速度。骡是种间杂交后代，天生不育。</VRE_Mule.description>
+  <VRE_Mule.tools.0.label>头</VRE_Mule.tools.0.label>
+  <VRE_Mule.tools.1.label>左蹄</VRE_Mule.tools.1.label>
+  <VRE_Mule.tools.1.labelNoLocation>蹄</VRE_Mule.tools.1.labelNoLocation>
+  <VRE_Mule.tools.2.label>右蹄</VRE_Mule.tools.2.label>
+  <VRE_Mule.tools.2.labelNoLocation>蹄</VRE_Mule.tools.2.labelNoLocation>
+
+</LanguageData>

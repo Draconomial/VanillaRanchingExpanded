@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <VRE_WoolCow.label>牛毛</VRE_WoolCow.label>
+  <VRE_WoolCow.description>从绒毛牛身上剪下的毛，保暖性能良好。</VRE_WoolCow.description>
+
+  <VRE_RoughWool.label>粗毛</VRE_RoughWool.label>
+  <VRE_RoughWool.description>从强健家畜身上剪下的粗糙耐用纤维，保温性能出色，也很耐磨。</VRE_RoughWool.description>
+
+</LanguageData>

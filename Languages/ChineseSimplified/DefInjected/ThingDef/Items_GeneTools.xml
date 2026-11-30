@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <VRE_AnimalGamete.label>配子</VRE_AnimalGamete.label>
+  <VRE_AnimalGamete.description>装在保护胶囊中的雄性动物配子。植入未怀孕的雌性动物后，可使其怀孕并传递父本的遗传信息。</VRE_AnimalGamete.description>
+  <VRE_AnimalGamete.comps.CompUsable.useLabel>植入配子</VRE_AnimalGamete.comps.CompUsable.useLabel>
+
+</LanguageData>

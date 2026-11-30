@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <VRE_Muskox.description>被毛蓬松的耐寒哺乳动物，以厚实的保暖毛和能在极寒环境中生存而著称。</VRE_Muskox.description>
+  <VRE_Muskox.label>麝牛</VRE_Muskox.label>
+
+  <VRE_Peacock.description>羽毛华丽的大型鸟类。雄孔雀会展开尾羽进行复杂的求偶展示。</VRE_Peacock.description>
+  <VRE_Peacock.label>孔雀</VRE_Peacock.label>
+
+  <VRE_Quail.description>身材矮胖、栖息在地面的小型鸟类，头上长有独特的翎羽。</VRE_Quail.description>
+  <VRE_Quail.label>鹌鹑</VRE_Quail.label>
+
+  <VRE_Swan.description>体态优雅的大型水禽，美丽却出人意料地凶猛。</VRE_Swan.description>
+  <VRE_Swan.label>天鹅</VRE_Swan.label>
+
+</LanguageData>

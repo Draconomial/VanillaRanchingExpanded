@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+	<VRE_Alpha>首领</VRE_Alpha>
+	<VRE_AlphaFighting>{0}和{1}正在争夺首领地位。</VRE_AlphaFighting>
+	<VRE_ToolGene>此基因工具包含的动物基因：{0}</VRE_ToolGene>
+	<VRE_CantApply>无法将动物基因“{0}”应用于{1}。</VRE_CantApply>
+	<VRE_AnimalDisease>动物疾病：{0}</VRE_AnimalDisease>
+	<VRE_AnimalDiseaseDesc>{0}患上了{1}，应尽快治疗。</VRE_AnimalDiseaseDesc>
+	<VRE_AnimalDiseases>动物患病</VRE_AnimalDiseases>
+	<VRE_AnimalDiseasesDesc>患病动物数量：{0}。应尽快为它们治疗。</VRE_AnimalDiseasesDesc>
+	<VRE_OldAge>年迈：{0}</VRE_OldAge>
+	<VRE_OldAgeDesc>{0}已显露出衰老的迹象，可能时日无多。</VRE_OldAgeDesc>
+	<VRE_ReassignAnimalPen>重新分配畜栏</VRE_ReassignAnimalPen>
+	<VRE_SurgeryDisableReasonGameteExtracted>近期已提取过配子</VRE_SurgeryDisableReasonGameteExtracted>
+	<VRE_NotACompatibleAnimal>此动物不适用动物基因系统</VRE_NotACompatibleAnimal>
+	<VRE_OnlyFemale>只能给雌性动物植入配子</VRE_OnlyFemale>
+	<VRE_DifferentFeratype>只能给与配子供体属于同一繁育家族的动物植入配子</VRE_DifferentFeratype>
+	<VRE_AlreadyPregnant>不能给已怀孕的动物植入配子</VRE_AlreadyPregnant>
+	<VRE_YouNeedHelp>你需要帮助</VRE_YouNeedHelp>
+	<VRE_NotEggLayers>不能从卵生动物身上提取配子</VRE_NotEggLayers>
+	<VRE_NutritionToStore>储备营养量</VRE_NutritionToStore>
+	<VRE_TargetNutrition>此饲料槽的目标营养量。设为0可关闭自动补充。</VRE_TargetNutrition>
+	<VRE_TroughNutrition>营养量：{0} / {1}</VRE_TroughNutrition>
+	<VRE_TroughDisabled>已关闭自动补充。</VRE_TroughDisabled>
+	<VRE_TroughRefilling>本次补充还需{0}点营养。</VRE_TroughRefilling>
+
+	<!-- Stats -->
+
+	<VRE_MilkYieldFactorDetails>此动物的基础产奶量为{0}。应用产奶量系数后，产奶量为{1}。</VRE_MilkYieldFactorDetails>
+	<VRE_MilkIntervalOffsetDetails>此动物的基础挤奶间隔为{0}天。应用挤奶间隔修正后，间隔为{1}天，最短为1天。</VRE_MilkIntervalOffsetDetails>
+	<VRE_WoolYieldFactorDetails>此动物的基础产毛量为{0}单位的{1}。应用产毛量系数后，产毛量为{2}单位的{1}。</VRE_WoolYieldFactorDetails>
+	<VRE_WoolIntervalFactorDetails>此动物的基础剪毛间隔为{0}天。应用剪毛间隔系数后，间隔为{1}天，最短为1天。</VRE_WoolIntervalFactorDetails>
+	<VRE_EggIntervalFactorDetails>此动物的产蛋间隔为{0}天。应用产蛋间隔系数后，间隔为{1}天。</VRE_EggIntervalFactorDetails>
+	<VRE_EggYieldOffsetDetails>此动物每次产蛋的基础数量为{0}至{1}枚。应用产蛋量修正后，每次产{2}至{3}枚，最少为1枚。</VRE_EggYieldOffsetDetails>
+</LanguageData>

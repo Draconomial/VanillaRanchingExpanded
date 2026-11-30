@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <VRE_Bovines.label>牛类</VRE_Bovines.label>
+  <VRE_Bovines.description>这一家族源自旧地球的大型牛科动物，包括为肉、奶、劳役等用途而育成的耐劳食草动物。</VRE_Bovines.description>
+
+  <VRE_Suines.label>猪类</VRE_Suines.label>
+  <VRE_Suines.description>适应力强的杂食动物，以生长快、饲料转化率高而著称，有许多适合不同饲养方式的品种。</VRE_Suines.description>
+
+  <VRE_Ovines.label>绵羊类</VRE_Ovines.label>
+  <VRE_Ovines.description>这些群居动物传统上用于获取纤维和肉。经选育后，既有适应粗放放牧的品种，也有专门生产某种产品的品种。</VRE_Ovines.description>
+
+  <VRE_Boomalope.label>爆炸羊类</VRE_Boomalope.label>
+  <VRE_Boomalope.description>源自工程改造动物的奇特家畜，容易引发火灾，经过选育后具有易燃的生理特征和多种独特的适应性。</VRE_Boomalope.description>
+
+  <VRE_Goats.label>山羊类</VRE_Goats.label>
+  <VRE_Goats.description>强健的家养哺乳动物，能提供奶、消化粗硬枝叶，还十分善于攀爬。</VRE_Goats.description>
+
+  <VRE_Horses.label>马类</VRE_Horses.label>
+  <VRE_Horses.description>强健的有蹄动物，以力量、速度和耐力著称，是可靠的坐骑和驮兽。</VRE_Horses.description>
+
+  <VRE_Alpaca.label>羊驼类</VRE_Alpaca.label>
+  <VRE_Alpaca.description>家养的骆驼科动物，有浓密柔软的毛，性格却出奇地倔强。</VRE_Alpaca.description>
+
+  <VRE_Camels.label>骆驼类</VRE_Camels.label>
+  <VRE_Camels.description>适应严酷干旱环境的强健驮兽，可以长途驮运重物。</VRE_Camels.description>
+
+  <VRE_Cassowary.label>鹤鸵类</VRE_Cassowary.label>
+  <VRE_Cassowary.description>不会飞的大型鸟类，腿部强劲，长有匕首般危险的利爪。</VRE_Cassowary.description>
+
+  <VRE_Chickens.label>鸡类</VRE_Chickens.label>
+  <VRE_Chickens.description>常见家禽，因能提供蛋和肉、性情随和而受到重视。</VRE_Chickens.description>
+
+  <VRE_Ducks.label>鸭类</VRE_Ducks.label>
+  <VRE_Ducks.description>家养水禽，能提供蛋和肉，体质强健。</VRE_Ducks.description>
+
+  <VRE_Emus.label>鸸鹋类</VRE_Emus.label>
+  <VRE_Emus.description>腿长而不会飞的大型鸟类，好奇而适应力强，但脾气出了名地差。</VRE_Emus.description>
+
+  <VRE_MegaChickens.label>巨鸡类</VRE_MegaChickens.label>
+  <VRE_MegaChickens.description>王室豢养的奇特家禽，是娇生惯养的贵族养来取乐的宠物。这种鸟会一直长大。</VRE_MegaChickens.description>
+
+  <VRE_Ostriches.label>鸵鸟类</VRE_Ostriches.label>
+  <VRE_Ostriches.description>不会飞的大型鸟类，以跑得快、耐性强和产巨蛋而著称。</VRE_Ostriches.description>
+
+  <VRE_Peacocks.label>孔雀类</VRE_Peacocks.label>
+  <VRE_Peacocks.description>引人注目的鸟类，以绚丽的羽毛和华丽的尾羽著称。</VRE_Peacocks.description>
+
+  <VRE_Quail.label>鹌鹑类</VRE_Quail.label>
+  <VRE_Quail.description>小巧强健的鸟类，能提供蛋和肉，繁殖力也很强。</VRE_Quail.description>
+
+  <VRE_Swan.label>天鹅类</VRE_Swan.label>
+  <VRE_Swan.description>姿态优雅的水禽，以醒目的羽色、修长的颈项和稳定的配偶关系著称。</VRE_Swan.description>
+
+  <VRE_Goose.label>鹅类</VRE_Goose.label>
+  <VRE_Goose.description>强健且领地性很强的鸟类，叫声响亮，会凶猛地保护同伴。</VRE_Goose.description>
+
+  <VRE_Turkey.label>火鸡类</VRE_Turkey.label>
+  <VRE_Turkey.description>体型大而强健的鸟类，常成群觅食，会用庞大的身躯威吓潜在威胁。</VRE_Turkey.description>
+
+</LanguageData>

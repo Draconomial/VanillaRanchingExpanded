@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <VRE_HorseDraft.label>挽马</VRE_HorseDraft.label>
+  <VRE_HorseDraft.labelMale>公挽马</VRE_HorseDraft.labelMale>
+  <VRE_HorseDraft.labelFemale>母挽马</VRE_HorseDraft.labelFemale>
+  <VRE_HorseDraft.lifeStages.0.label>挽马幼驹</VRE_HorseDraft.lifeStages.0.label>
+
+</LanguageData>

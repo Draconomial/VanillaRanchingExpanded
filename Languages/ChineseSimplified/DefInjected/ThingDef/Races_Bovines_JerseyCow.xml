@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <VRE_CowJersey.label>娟姗牛</VRE_CowJersey.label>
+  <VRE_CowJersey.description>体型紧凑、姿态优雅的牛种，以优质牛奶闻名。娟姗牛比体型较大的牛种更小，生产效率更高，适合长期、高产的乳业经营。</VRE_CowJersey.description>
+  <VRE_CowJersey.tools.1.label>头</VRE_CowJersey.tools.1.label>
+  <VRE_CowJersey.tools.2.label>左蹄</VRE_CowJersey.tools.2.label>
+  <VRE_CowJersey.tools.2.labelNoLocation>蹄</VRE_CowJersey.tools.2.labelNoLocation>
+  <VRE_CowJersey.tools.3.label>右蹄</VRE_CowJersey.tools.3.label>
+  <VRE_CowJersey.tools.3.labelNoLocation>蹄</VRE_CowJersey.tools.3.labelNoLocation>
+
+</LanguageData>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <VRE_Sheep.description>普通绵羊是体型较小的家养食草动物，通常长有淡黄色的羊毛和中等长度的角。</VRE_Sheep.description>
+  <VRE_Sheep.label>绵羊</VRE_Sheep.label>
+
+  <VRE_MerinoSheep.description>美利奴羊经过多代选育，专为最大程度地产毛而培育。浓密的羊毛以肌肉、速度和活力为代价；这个品种的性情也极为温顺。</VRE_MerinoSheep.description>
+  <VRE_MerinoSheep.label>美利奴羊</VRE_MerinoSheep.label>
+
+  <VRE_DorperSheep.description>杜泊羊是体格粗壮的肉用短毛羊。发达的肌肉需要快速的代谢来维持，粗壮的体格也使它们比普通绵羊略慢。它们不产羊毛。</VRE_DorperSheep.description>
+  <VRE_DorperSheep.label>杜泊羊</VRE_DorperSheep.label>
+
+  <VRE_DairySheep.description>乳用绵羊是专为产奶而选育的大型家畜。它们能提供大量奶和正常数量的羊毛，但体质较弱，需要稳定的食物供应来维持快速代谢。</VRE_DairySheep.description>
+  <VRE_DairySheep.label>乳用绵羊</VRE_DairySheep.label>
+
+  <VRE_ShaggySheep.description>体型庞大、被毛结成长绺的绵羊，容易沾染污物。它们行动较慢，产毛量虽少，但粗毛极耐磨，肉量也很可观。</VRE_ShaggySheep.description>
+  <VRE_ShaggySheep.label>蓬毛绵羊</VRE_ShaggySheep.label>
+
+</LanguageData>

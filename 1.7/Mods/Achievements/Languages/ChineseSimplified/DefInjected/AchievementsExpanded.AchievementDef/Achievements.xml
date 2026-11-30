@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <VRE_BestBoyEver.label>最棒的狗狗</VRE_BestBoyEver.label>
+  <VRE_BestBoyEver.description>获得一只柯利牧羊犬来管理牧场。</VRE_BestBoyEver.description>
+
+  <VRE_HealthySpecimen.label>健康典范</VRE_HealthySpecimen.label>
+  <VRE_HealthySpecimen.description>获得一只携带极强活力基因的牧场动物。</VRE_HealthySpecimen.description>
+
+  <VRE_MovingLikeTheWind.label>健步如飞</VRE_MovingLikeTheWind.label>
+  <VRE_MovingLikeTheWind.description>获得一只携带极速基因的牧场动物。</VRE_MovingLikeTheWind.description>
+
+  <VRE_CleverGirl.label>真聪明！</VRE_CleverGirl.label>
+  <VRE_CleverGirl.description>获得一只携带高级智力基因的牧场动物。</VRE_CleverGirl.description>
+
+  <VRE_Stinky.label>臭烘烘！</VRE_Stinky.label>
+  <VRE_Stinky.description>获得一只携带极其肮脏基因的牧场动物。</VRE_Stinky.description>
+
+  <VRE_MaximumBaconry.label>培根大丰收</VRE_MaximumBaconry.label>
+  <VRE_MaximumBaconry.description>获得一只培根产量达到最高的猪类动物。</VRE_MaximumBaconry.description>
+
+  <VRE_ExtractGamete.label>配子提取</VRE_ExtractGamete.label>
+  <VRE_ExtractGamete.description>从一只牧场动物身上提取配子。</VRE_ExtractGamete.description>
+
+  <VRE_FullBarn.label>牛棚满员</VRE_FullBarn.label>
+  <VRE_FullBarn.description>集齐本模组的五个牛品种（安格斯牛、乳用牛、绒毛牛、瘤牛和娟姗牛）。</VRE_FullBarn.description>
+
+  <VRE_FullPigsty.label>猪圈满员</VRE_FullPigsty.label>
+  <VRE_FullPigsty.description>集齐本模组的三个猪品种（伊比利亚猪、巴克夏猪和杜洛克猪）。</VRE_FullPigsty.description>
+
+  <VRE_FullPen.label>羊圈满员</VRE_FullPen.label>
+  <VRE_FullPen.description>集齐本模组的四个绵羊品种（乳用绵羊、美利奴羊、杜泊羊和蓬毛绵羊）。</VRE_FullPen.description>
+
+  <VRE_FullStable.label>马厩满员</VRE_FullStable.label>
+  <VRE_FullStable.description>集齐本模组的三个马品种（阿拉伯马、挽马和科尼克马）。</VRE_FullStable.description>
+
+  <VRE_Stubborn.label>倔脾气</VRE_Stubborn.label>
+  <VRE_Stubborn.description>让驴与任意一种马杂交，获得一头骡。</VRE_Stubborn.description>
+
+  <VRE_OldManCow.label>老牛</VRE_OldManCow.label>
+  <VRE_OldManCow.description>获得一只进入老年期的动物。</VRE_OldManCow.description>
+
+</LanguageData>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <VRE_Cow.description>普通奶牛是大型家养有蹄动物。经过数千年的选育，它们能提供奶、肉和皮革。</VRE_Cow.description>
+  <VRE_Cow.label>奶牛</VRE_Cow.label>
+
+  <VRE_CowAngus.description>安格斯牛是专门的肉牛品种，以优质肉和强健体质著称，适合追求高效牛肉生产的牧场。</VRE_CowAngus.description>
+  <VRE_CowAngus.label>安格斯牛</VRE_CowAngus.label>
+
+  <VRE_CowDairy.description>经过专门选育的乳用牛能稳定地生产大量牛奶。</VRE_CowDairy.description>
+  <VRE_CowDairy.label>乳用牛</VRE_CowDairy.label>
+
+  <VRE_CowWooly.description>专门为稳定产毛而选育的牛种，适合以纺织为主的牧场。</VRE_CowWooly.description>
+  <VRE_CowWooly.label>绒毛牛</VRE_CowWooly.label>
+
+  <VRE_CowJersey.description>体型紧凑的乳用品种，能高效生产优质牛奶。</VRE_CowJersey.description>
+  <VRE_CowJersey.label>娟姗牛</VRE_CowJersey.label>
+
+  <VRE_CowZebu.description>适应炎热气候的强健品种，以性情刚烈和耐热著称。</VRE_CowZebu.description>
+  <VRE_CowZebu.label>瘤牛</VRE_CowZebu.label>
+
+  <VRE_Bison.description>体型庞大、耐性极强的牛种，天生适应严酷环境，以巨大的体型和丰富的产出受到重视。</VRE_Bison.description>
+  <VRE_Bison.label>野牛</VRE_Bison.label>
+
+  <VRE_Yak.description>强健耐寒的牛种，在恶劣环境中既能驮运货物，也能提供乳品。</VRE_Yak.description>
+  <VRE_Yak.label>牦牛</VRE_Yak.label>
+
+  <VRE_Muffalo.description>体型庞大、强健的群居动物，适应寒冷环境，擅长驮运重物。</VRE_Muffalo.description>
+  <VRE_Muffalo.label>雪牛</VRE_Muffalo.label>
+
+</LanguageData>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <VRE_AnimalVitality.label>动物活力</VRE_AnimalVitality.label>
+
+  <VRE_AnimalSpeed.label>动物速度</VRE_AnimalSpeed.label>
+
+  <VRE_AnimalSize.label>动物体型</VRE_AnimalSize.label>
+
+  <VRE_AnimalFilth.label>动物污物</VRE_AnimalFilth.label>
+
+  <VRE_AnimalWildness.label>动物野性</VRE_AnimalWildness.label>
+
+  <VRE_AnimalHungerRate.label>动物饥饿速度</VRE_AnimalHungerRate.label>
+
+  <VRE_AnimalMeatYield.label>动物产肉量</VRE_AnimalMeatYield.label>
+
+  <VRE_AnimalIntelligence.label>动物智力</VRE_AnimalIntelligence.label>
+
+  <VRE_AnimalMilkYield.label>动物产奶量</VRE_AnimalMilkYield.label>
+
+  <VRE_AnimalWoolYield.label>动物产毛量</VRE_AnimalWoolYield.label>
+
+  <VRE_AnimalProductsYield.label>动物产品产量</VRE_AnimalProductsYield.label>
+
+  <VRE_AnimalLitterSize.label>动物窝产仔数</VRE_AnimalLitterSize.label>
+
+  <VRE_AnimalBaconYield.label>培根产量</VRE_AnimalBaconYield.label>
+
+  <VRE_EggYield.label>产蛋量</VRE_EggYield.label>
+
+  <VRE_PackCapacity.label>载重能力</VRE_PackCapacity.label>
+
+  <VRE_Fertility.label>生育能力</VRE_Fertility.label>
+
+</LanguageData>

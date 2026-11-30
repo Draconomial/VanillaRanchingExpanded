@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <VRE_UseGeneTool.reportString>正在使用基因工具。</VRE_UseGeneTool.reportString>
+
+  <VRE_ImplantGamete.reportString>正在植入配子。</VRE_ImplantGamete.reportString>
+
+  <VRE_HerdAnimal.reportString>正在驱赶TargetA。</VRE_HerdAnimal.reportString>
+
+  <VRE_FleeToPen.reportString>正在逃回畜栏。</VRE_FleeToPen.reportString>
+
+  <VRE_RefillAnimalTrough.reportString>正在补充动物饲料槽。</VRE_RefillAnimalTrough.reportString>
+
+</LanguageData>

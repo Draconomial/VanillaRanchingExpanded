@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <VRE_Camel.description>适应干旱环境的大型陆生哺乳动物，自古便被驯养。它们的毛和皮革很能隔绝沙漠的热气，奶也很有营养。</VRE_Camel.description>
+  <VRE_Camel.label>骆驼</VRE_Camel.label>
+
+  <VRE_WildGoose.description>未经驯化的灰鹅。家鹅经过数千年的选育，体型更大；野鹅产蛋较少，以好斗著称。</VRE_WildGoose.description>
+  <VRE_WildGoose.label>野鹅</VRE_WildGoose.label>
+
+</LanguageData>

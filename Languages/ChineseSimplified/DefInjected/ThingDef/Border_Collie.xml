@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <VRE_Collie.label>柯利牧羊犬</VRE_Collie.label>
+  <VRE_Collie.description>精力旺盛、聪明机敏的中型犬，擅长把游荡的家畜赶回牧场。</VRE_Collie.description>
+  <VRE_Collie.tools.0.label>左爪</VRE_Collie.tools.0.label>
+  <VRE_Collie.tools.0.labelNoLocation>爪</VRE_Collie.tools.0.labelNoLocation>
+  <VRE_Collie.tools.1.label>右爪</VRE_Collie.tools.1.label>
+  <VRE_Collie.tools.1.labelNoLocation>爪</VRE_Collie.tools.1.labelNoLocation>
+  <VRE_Collie.tools.3.label>头</VRE_Collie.tools.3.label>
+
+</LanguageData>

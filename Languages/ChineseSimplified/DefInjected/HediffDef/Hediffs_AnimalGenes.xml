@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <VRE_VerySlowMetabolism.label>极慢代谢</VRE_VerySlowMetabolism.label>
+  <VRE_VerySlowMetabolism.description>这是隐藏的健康状态，会根据动物基因调整饥饿速度。</VRE_VerySlowMetabolism.description>
+
+  <VRE_SlowMetabolism.label>缓慢代谢</VRE_SlowMetabolism.label>
+  <VRE_SlowMetabolism.description>这是隐藏的健康状态，会根据动物基因调整饥饿速度。</VRE_SlowMetabolism.description>
+
+  <VRE_FastMetabolism.label>快速代谢</VRE_FastMetabolism.label>
+  <VRE_FastMetabolism.description>这是隐藏的健康状态，会根据动物基因调整饥饿速度。</VRE_FastMetabolism.description>
+
+  <VRE_VeryFastMetabolism.label>极快代谢</VRE_VeryFastMetabolism.label>
+  <VRE_VeryFastMetabolism.description>这是隐藏的健康状态，会根据动物基因调整饥饿速度。</VRE_VeryFastMetabolism.description>
+
+  <VRE_Wild.label>狂野</VRE_Wild.label>
+  <VRE_Wild.description>这是隐藏的健康状态，会使野性过高的动物发脾气。</VRE_Wild.description>
+
+</LanguageData>

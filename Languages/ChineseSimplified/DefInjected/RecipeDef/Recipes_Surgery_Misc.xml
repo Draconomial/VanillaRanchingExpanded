@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <VRE_ExtractGamete.label>提取配子</VRE_ExtractGamete.label>
+  <VRE_ExtractGamete.description>将动物的配子提取到储存胶囊中。随后可将配子植入同一繁育家族的雌性动物，使其怀孕。</VRE_ExtractGamete.description>
+  <VRE_ExtractGamete.jobString>正在从TargetA提取配子。</VRE_ExtractGamete.jobString>
+
+</LanguageData>

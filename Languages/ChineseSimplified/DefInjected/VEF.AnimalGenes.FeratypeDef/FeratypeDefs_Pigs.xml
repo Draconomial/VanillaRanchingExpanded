@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <VRE_Pig.description>普通猪是强健的杂食家畜，适应力强，能高效产肉。</VRE_Pig.description>
+  <VRE_Pig.label>猪</VRE_Pig.label>
+
+  <VRE_WildPig.description>野猪是家猪行动敏捷、野性十足的祖先。其高效代谢和极强活力使它们很能适应野外生存。</VRE_WildPig.description>
+  <VRE_WildPig.label>野猪</VRE_WildPig.label>
+
+  <VRE_IberianPig.description>伊比利亚猪擅长自行觅食，性情稍野，容易照料，但每胎产仔数较少。</VRE_IberianPig.description>
+  <VRE_IberianPig.label>伊比利亚猪</VRE_IberianPig.label>
+
+  <VRE_DurocPig.description>杜洛克猪体型庞大，以体质强健和肌肉生长迅速而著称。它们食量惊人，以维持体型和出色的产肉量，产生的污物也比普通猪更多。</VRE_DurocPig.description>
+  <VRE_DurocPig.label>杜洛克猪</VRE_DurocPig.label>
+
+  <VRE_BerkshirePig.description>巴克夏猪是珍贵的传统品种。它们食量极大，能积累独特的脂肪纹理，因而拥有最高的培根产量。它们异常洁净且听话，但行动慢，每胎产仔数少。</VRE_BerkshirePig.description>
+  <VRE_BerkshirePig.label>巴克夏猪</VRE_BerkshirePig.label>
+
+</LanguageData>
