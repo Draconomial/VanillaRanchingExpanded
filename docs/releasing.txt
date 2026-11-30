@@ -1,0 +1,14 @@
+Packaging Vanilla Ranching Expanded
+
+Run this from the repository root after committing the release files. Use the
+release tag in place of HEAD when packaging a tagged release.
+
+    git archive --format=zip --prefix=VanillaRanchingExpanded/ --output=../VanillaRanchingExpanded.zip HEAD
+
+Use that ZIP as the release download. Git excludes docs/translation-template
+from the archive through .gitattributes.
+
+For Steam Workshop, extract the same ZIP into a new, empty staging directory
+outside the checkout and RimWorld's Mods folder. Use the extracted
+VanillaRanchingExpanded folder as the upload content. The uploader reads the
+folder on disk, so selecting the Git checkout would include the template.

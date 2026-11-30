@@ -1,2 +1,5 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Keep translator reference files in Git and omit them from release archives.
+/docs/translation-template export-ignore
