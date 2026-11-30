@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <VRE_DorperSheep.label>dorper sheep</VRE_DorperSheep.label>
+  <VRE_DorperSheep.description>A hardy breed of domestic hair sheep bred specifically for meat production. Unlike traditional sheep, they possess a very short, coarse coat that never grows long enough to require shearing. They grow rapidly and possess a heavy, muscular build, making them an excellent source of meat.</VRE_DorperSheep.description>
+  <VRE_DorperSheep.tools.0.label>head</VRE_DorperSheep.tools.0.label>
+  <VRE_DorperSheep.tools.1.label>left hoof</VRE_DorperSheep.tools.1.label>
+  <VRE_DorperSheep.tools.1.labelNoLocation>hoof</VRE_DorperSheep.tools.1.labelNoLocation>
+  <VRE_DorperSheep.tools.2.label>right hoof</VRE_DorperSheep.tools.2.label>
+  <VRE_DorperSheep.tools.2.labelNoLocation>hoof</VRE_DorperSheep.tools.2.labelNoLocation>
+
+</LanguageData>

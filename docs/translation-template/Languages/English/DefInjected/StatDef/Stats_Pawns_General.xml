@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <VRE_ManhunterOnDamageFactor.label>manhunter on damage factor</VRE_ManhunterOnDamageFactor.label>
+  <VRE_ManhunterOnDamageFactor.description>A multiplier on the chance this animal has of going manhunter after being damaged.</VRE_ManhunterOnDamageFactor.description>
+
+  <VRE_ManhunterOnTameFailFactor.label>manhunter on tame fail factor</VRE_ManhunterOnTameFailFactor.label>
+  <VRE_ManhunterOnTameFailFactor.description>A multiplier on the chance this animal has of going manhunter after a failed tame attempt.</VRE_ManhunterOnTameFailFactor.description>
+
+  <VRE_ManhunterOnDamageOffset.label>manhunter on damage offset</VRE_ManhunterOnDamageOffset.label>
+  <VRE_ManhunterOnDamageOffset.description>An offset on the chance this animal has of going manhunter after being damaged.</VRE_ManhunterOnDamageOffset.description>
+
+  <VRE_ManhunterOnTameFailOffset.label>manhunter on tame fail offset</VRE_ManhunterOnTameFailOffset.label>
+  <VRE_ManhunterOnTameFailOffset.description>An offset on the chance this animal has of going manhunter after a failed tame attempt.</VRE_ManhunterOnTameFailOffset.description>
+
+  <VRE_ManhunterOnRopingChance.label>manhunter on roping chance</VRE_ManhunterOnRopingChance.label>
+  <VRE_ManhunterOnRopingChance.description>The chance this animal has of going manhunter after being roped.</VRE_ManhunterOnRopingChance.description>
+
+  <VRE_HungerRateFactor.label>hunger rate factor</VRE_HungerRateFactor.label>
+  <VRE_HungerRateFactor.description>A multiplier on the hunger rate of this animal.</VRE_HungerRateFactor.description>
+
+  <VRE_RoamMTBFactor.label>roam interval factor</VRE_RoamMTBFactor.label>
+  <VRE_RoamMTBFactor.description>A multiplier on the roam interval of this animal.</VRE_RoamMTBFactor.description>
+
+  <VRE_MilkYieldFactor.label>milk yield factor</VRE_MilkYieldFactor.label>
+  <VRE_MilkYieldFactor.description>A multiplier on the amount of milk produced by this animal.</VRE_MilkYieldFactor.description>
+
+  <VRE_MilkIntervalOffset.label>milk interval offset</VRE_MilkIntervalOffset.label>
+  <VRE_MilkIntervalOffset.description>An offset in days to the interval of time needed for this animal to produce milk.</VRE_MilkIntervalOffset.description>
+  <VRE_MilkIntervalOffset.formatString>{0} days</VRE_MilkIntervalOffset.formatString>
+
+  <VRE_WoolYieldFactor.label>wool yield factor</VRE_WoolYieldFactor.label>
+  <VRE_WoolYieldFactor.description>A multiplier on the amount of wool produced by this animal.</VRE_WoolYieldFactor.description>
+
+  <VRE_WoolIntervalFactor.label>wool interval factor</VRE_WoolIntervalFactor.label>
+  <VRE_WoolIntervalFactor.description>A multiplier on the interval of time needed for this animal to produce wool.</VRE_WoolIntervalFactor.description>
+
+  <VRE_AdditionalButcherProductsFactor.label>additional butcher products yield factor</VRE_AdditionalButcherProductsFactor.label>
+  <VRE_AdditionalButcherProductsFactor.description>A multiplier on the amount of additional butcher products produced by this animal.</VRE_AdditionalButcherProductsFactor.description>
+
+  <VRE_EggIntervalFactor.label>egg interval factor</VRE_EggIntervalFactor.label>
+  <VRE_EggIntervalFactor.description>A multiplier on the interval of time needed for this animal to lay an egg.</VRE_EggIntervalFactor.description>
+
+  <VRE_EggYieldOffset.label>egg yield offset</VRE_EggYieldOffset.label>
+  <VRE_EggYieldOffset.description>An offset to the amount of eggs produced by this animal.</VRE_EggYieldOffset.description>
+
+</LanguageData>

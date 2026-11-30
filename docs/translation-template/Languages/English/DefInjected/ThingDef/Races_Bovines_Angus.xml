@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <VRE_CowAngus.label>angus</VRE_CowAngus.label>
+  <VRE_CowAngus.description>A specialized beef cattle breed known for its hardiness and superior meat quality. Angus cattle are stockier than standard dairy cows and are prized by ranchers for their efficient conversion of forage into high-quality beef. While they do not provide milk, their docile nature and robust health make them a staple of any efficient ranch.</VRE_CowAngus.description>
+  <VRE_CowAngus.tools.1.label>head</VRE_CowAngus.tools.1.label>
+  <VRE_CowAngus.tools.2.label>left hoof</VRE_CowAngus.tools.2.label>
+  <VRE_CowAngus.tools.2.labelNoLocation>hoof</VRE_CowAngus.tools.2.labelNoLocation>
+  <VRE_CowAngus.tools.3.label>right hoof</VRE_CowAngus.tools.3.label>
+  <VRE_CowAngus.tools.3.labelNoLocation>hoof</VRE_CowAngus.tools.3.labelNoLocation>
+
+</LanguageData>

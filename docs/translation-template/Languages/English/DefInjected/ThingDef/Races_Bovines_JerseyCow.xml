@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <VRE_CowJersey.label>jersey cow</VRE_CowJersey.label>
+  <VRE_CowJersey.description>A compact, elegant breed renowned for the superior quality of its milk. Jersey cows are smaller and more efficient than their larger cousins, making them excellent for sustainable, high-yield dairy production.</VRE_CowJersey.description>
+  <VRE_CowJersey.tools.1.label>head</VRE_CowJersey.tools.1.label>
+  <VRE_CowJersey.tools.2.label>left hoof</VRE_CowJersey.tools.2.label>
+  <VRE_CowJersey.tools.2.labelNoLocation>hoof</VRE_CowJersey.tools.2.labelNoLocation>
+  <VRE_CowJersey.tools.3.label>right hoof</VRE_CowJersey.tools.3.label>
+  <VRE_CowJersey.tools.3.labelNoLocation>hoof</VRE_CowJersey.tools.3.labelNoLocation>
+
+</LanguageData>

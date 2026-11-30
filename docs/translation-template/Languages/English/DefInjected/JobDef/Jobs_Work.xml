@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <VRE_UseGeneTool.reportString>using gene tool.</VRE_UseGeneTool.reportString>
+
+  <VRE_ImplantGamete.reportString>implanting gamete.</VRE_ImplantGamete.reportString>
+
+  <VRE_HerdAnimal.reportString>herding TargetA.</VRE_HerdAnimal.reportString>
+
+  <VRE_FleeToPen.reportString>fleeing to pen.</VRE_FleeToPen.reportString>
+
+  <VRE_RefillAnimalTrough.reportString>refilling an animal trough.</VRE_RefillAnimalTrough.reportString>
+
+</LanguageData>

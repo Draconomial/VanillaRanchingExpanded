@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <VRE_DurocPig.label>duroc pig</VRE_DurocPig.label>
+  <VRE_DurocPig.labelMale>duroc boar</VRE_DurocPig.labelMale>
+  <VRE_DurocPig.labelFemale>duroc sow</VRE_DurocPig.labelFemale>
+  <VRE_DurocPig.lifeStages.0.label>duroc piglet</VRE_DurocPig.lifeStages.0.label>
+
+</LanguageData>

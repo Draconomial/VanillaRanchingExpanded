@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <VRE_BestBoyEver.label>best boy ever</VRE_BestBoyEver.label>
+  <VRE_BestBoyEver.description>Acquire a Collie to manage your ranches</VRE_BestBoyEver.description>
+
+  <VRE_HealthySpecimen.label>Healthy specimen</VRE_HealthySpecimen.label>
+  <VRE_HealthySpecimen.description>Get a ranch animal with a perfect vitality animal gene</VRE_HealthySpecimen.description>
+
+  <VRE_MovingLikeTheWind.label>Moving like the wind</VRE_MovingLikeTheWind.label>
+  <VRE_MovingLikeTheWind.description>Get a ranch animal with a very fast animal gene</VRE_MovingLikeTheWind.description>
+
+  <VRE_CleverGirl.label>Clever girl!</VRE_CleverGirl.label>
+  <VRE_CleverGirl.description>Get a ranch animal with an advanced intelligence animal gene</VRE_CleverGirl.description>
+
+  <VRE_Stinky.label>Stinky!</VRE_Stinky.label>
+  <VRE_Stinky.description>Get a ranch animal with a very filthy animal gene</VRE_Stinky.description>
+
+  <VRE_MaximumBaconry.label>Maximum baconry</VRE_MaximumBaconry.label>
+  <VRE_MaximumBaconry.description>Get a member of the pig feratype family that produces maximum bacon</VRE_MaximumBaconry.description>
+
+  <VRE_ExtractGamete.label>Gamete extraction</VRE_ExtractGamete.label>
+  <VRE_ExtractGamete.description>Extract a gamete from a ranch animal</VRE_ExtractGamete.description>
+
+  <VRE_FullBarn.label>Full barn</VRE_FullBarn.label>
+  <VRE_FullBarn.description>Get the five feratypes of bovines from this mod (Angus, Dairy, Wooly, Zebu and Jersey)</VRE_FullBarn.description>
+
+  <VRE_FullPigsty.label>Full pigsty</VRE_FullPigsty.label>
+  <VRE_FullPigsty.description>Get the three feratypes of pigs from this mod (Iberian, Berkshire, and Duroc)</VRE_FullPigsty.description>
+
+  <VRE_FullPen.label>Full pen</VRE_FullPen.label>
+  <VRE_FullPen.description>Get the four feratypes of sheep from this mod (Dairy, Merino, Dorper, and Shaggy)</VRE_FullPen.description>
+
+  <VRE_FullStable.label>Full stable</VRE_FullStable.label>
+  <VRE_FullStable.description>Get the three feratypes of horses from this mod (Arabian, Draft, and Konik)</VRE_FullStable.description>
+
+  <VRE_Stubborn.label>Stubborn</VRE_Stubborn.label>
+  <VRE_Stubborn.description>Get a mule by crossbreeding a donkey and any horse</VRE_Stubborn.description>
+
+  <VRE_OldManCow.label>Old man cow</VRE_OldManCow.label>
+  <VRE_OldManCow.description>Get an animal that grows old</VRE_OldManCow.description>
+
+</LanguageData>

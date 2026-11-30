@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <VRE_Collie.label>collie</VRE_Collie.label>
+  <VRE_Collie.description>A medium-sized, highly intelligent dog with boundless energy for herding roaming livestock back to their pastures.</VRE_Collie.description>
+  <VRE_Collie.tools.0.label>left claw</VRE_Collie.tools.0.label>
+  <VRE_Collie.tools.0.labelNoLocation>claw</VRE_Collie.tools.0.labelNoLocation>
+  <VRE_Collie.tools.1.label>right claw</VRE_Collie.tools.1.label>
+  <VRE_Collie.tools.1.labelNoLocation>claw</VRE_Collie.tools.1.labelNoLocation>
+  <VRE_Collie.tools.3.label>head</VRE_Collie.tools.3.label>
+
+</LanguageData>

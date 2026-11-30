@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <VRE_AnimalTantrum.label>animal tantrum</VRE_AnimalTantrum.label>
+  <VRE_AnimalTantrum.baseInspectLine>Mental state: Animal Tantrum</VRE_AnimalTantrum.baseInspectLine>
+  <VRE_AnimalTantrum.recoveryMessage>{0} is no longer having an animal tantrum.</VRE_AnimalTantrum.recoveryMessage>
+  <VRE_AnimalTantrum.beginLetter>{0} is having an animal tantrum.\n\n[PAWN_pronoun] will smash up random furniture, items and structures.</VRE_AnimalTantrum.beginLetter>
+
+  <VRE_AlphaFighting.label>alpha fighting</VRE_AlphaFighting.label>
+  <VRE_AlphaFighting.baseInspectLine>Mental state: Alpha fighting</VRE_AlphaFighting.baseInspectLine>
+
+</LanguageData>

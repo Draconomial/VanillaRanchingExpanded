@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <VRE_CowZebu.label>zebu cow</VRE_CowZebu.label>
+  <VRE_CowZebu.labelMale>zebu bull</VRE_CowZebu.labelMale>
+  <VRE_CowZebu.lifeStages.0.label>zebu calf</VRE_CowZebu.lifeStages.0.label>
+  <VRE_CowZebu.lifeStages.0.labelPlural>zebu calves</VRE_CowZebu.lifeStages.0.labelPlural>
+
+</LanguageData>

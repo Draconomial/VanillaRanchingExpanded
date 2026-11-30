@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <VRE_HorseDraft.label>draft horse</VRE_HorseDraft.label>
+  <VRE_HorseDraft.labelMale>draft stallion</VRE_HorseDraft.labelMale>
+  <VRE_HorseDraft.labelFemale>draft mare</VRE_HorseDraft.labelFemale>
+  <VRE_HorseDraft.lifeStages.0.label>draft foal</VRE_HorseDraft.lifeStages.0.label>
+
+</LanguageData>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <VRE_CowDairy.label>dairy cow</VRE_CowDairy.label>
+  <VRE_CowDairy.description>A highly specialized breed optimized for consistent and high-volume milk production, the dairy cow is the cornerstone of any efficient farm. Bred for a docile temperament and high metabolic efficiency, they require frequent milking but provide a steady supply of resources.</VRE_CowDairy.description>
+  <VRE_CowDairy.tools.1.label>head</VRE_CowDairy.tools.1.label>
+  <VRE_CowDairy.tools.2.label>left hoof</VRE_CowDairy.tools.2.label>
+  <VRE_CowDairy.tools.2.labelNoLocation>hoof</VRE_CowDairy.tools.2.labelNoLocation>
+  <VRE_CowDairy.tools.3.label>right hoof</VRE_CowDairy.tools.3.label>
+  <VRE_CowDairy.tools.3.labelNoLocation>hoof</VRE_CowDairy.tools.3.labelNoLocation>
+
+</LanguageData>

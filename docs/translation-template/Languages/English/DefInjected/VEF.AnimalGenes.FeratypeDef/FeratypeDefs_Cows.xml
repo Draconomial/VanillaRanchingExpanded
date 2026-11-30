@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <VRE_Cow.description>The baseliner cow is a large domesticated ungulate that has been selectively bred over millennia to serve as a versatile source of milk, meat, and leather.</VRE_Cow.description>
+  <VRE_Cow.label>cow</VRE_Cow.label>
+
+  <VRE_CowAngus.description>A specialized beef breed prized for its superior meat quality and hardy nature, Angus is an efficient choice for ranchers seeking to maximize beef production.</VRE_CowAngus.description>
+  <VRE_CowAngus.label>angus</VRE_CowAngus.label>
+
+  <VRE_CowDairy.description>A highly specialized breed optimized for consistent and high-volume milk production.</VRE_CowDairy.description>
+  <VRE_CowDairy.label>dairy cow</VRE_CowDairy.label>
+
+  <VRE_CowWooly.description>A specialized breed optimized for consistent wool production, perfect for textile-focused ranches.</VRE_CowWooly.description>
+  <VRE_CowWooly.label>wooly cow</VRE_CowWooly.label>
+
+  <VRE_CowJersey.description>A compact dairy breed optimized for efficient, high-quality milk production.</VRE_CowJersey.description>
+  <VRE_CowJersey.label>jersey cow</VRE_CowJersey.label>
+
+  <VRE_CowZebu.description>A hardy, spirited breed adapted to hot climates, known for their wild temperament and heat tolerance.</VRE_CowZebu.description>
+  <VRE_CowZebu.label>zebu cow</VRE_CowZebu.label>
+
+  <VRE_Bison.description>A massive and resilient bovine breed, naturally adapted to harsh environments and valued for its sheer size and resource yield.</VRE_Bison.description>
+  <VRE_Bison.label>bison</VRE_Bison.label>
+
+  <VRE_Yak.description>A robust, cold-adapted breed known for its hardiness, useful as both a pack animal and a source of dairy in harsh environments.</VRE_Yak.description>
+  <VRE_Yak.label>yak</VRE_Yak.label>
+
+  <VRE_Muffalo.description>A large, hardy, blue-furred herd animal optimized for cold environments and heavy transport.</VRE_Muffalo.description>
+  <VRE_Muffalo.label>muffalo</VRE_Muffalo.label>
+
+</LanguageData>

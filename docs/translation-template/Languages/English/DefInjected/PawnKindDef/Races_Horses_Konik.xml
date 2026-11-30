@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <VRE_HorseKonik.label>konik horse</VRE_HorseKonik.label>
+  <VRE_HorseKonik.labelMale>konik stallion</VRE_HorseKonik.labelMale>
+  <VRE_HorseKonik.labelFemale>konik mare</VRE_HorseKonik.labelFemale>
+  <VRE_HorseKonik.lifeStages.0.label>konik foal</VRE_HorseKonik.lifeStages.0.label>
+
+</LanguageData>

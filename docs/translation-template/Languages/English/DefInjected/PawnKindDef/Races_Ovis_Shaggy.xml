@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <VRE_ShaggySheep.label>shaggy sheep</VRE_ShaggySheep.label>
+  <VRE_ShaggySheep.labelPlural>shaggy sheep</VRE_ShaggySheep.labelPlural>
+  <VRE_ShaggySheep.labelMale>shaggy ram</VRE_ShaggySheep.labelMale>
+  <VRE_ShaggySheep.labelFemale>shaggy ewe</VRE_ShaggySheep.labelFemale>
+  <VRE_ShaggySheep.lifeStages.0.label>shaggy lamb</VRE_ShaggySheep.lifeStages.0.label>
+  <VRE_ShaggySheep.lifeStages.0.labelPlural>shaggy lambs</VRE_ShaggySheep.lifeStages.0.labelPlural>
+
+</LanguageData>

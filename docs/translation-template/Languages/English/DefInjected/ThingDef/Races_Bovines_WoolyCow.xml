@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <VRE_CowWooly.label>wooly cow</VRE_CowWooly.label>
+  <VRE_CowWooly.description>A fluffy, specialized cow breed known for its thick, warm coat. While its milk production is minimal, it is highly valued by ranchers for its consistent wool yield, making it an essential addition to any farm focusing on textiles.</VRE_CowWooly.description>
+  <VRE_CowWooly.tools.1.label>head</VRE_CowWooly.tools.1.label>
+  <VRE_CowWooly.tools.2.label>left hoof</VRE_CowWooly.tools.2.label>
+  <VRE_CowWooly.tools.2.labelNoLocation>hoof</VRE_CowWooly.tools.2.labelNoLocation>
+  <VRE_CowWooly.tools.3.label>right hoof</VRE_CowWooly.tools.3.label>
+  <VRE_CowWooly.tools.3.labelNoLocation>hoof</VRE_CowWooly.tools.3.labelNoLocation>
+
+</LanguageData>

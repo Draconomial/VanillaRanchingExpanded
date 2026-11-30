@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <VRE_DorperSheep.label>dorper sheep</VRE_DorperSheep.label>
+  <VRE_DorperSheep.labelPlural>dorper sheep</VRE_DorperSheep.labelPlural>
+  <VRE_DorperSheep.labelMale>dorper ram</VRE_DorperSheep.labelMale>
+  <VRE_DorperSheep.labelFemale>dorper ewe</VRE_DorperSheep.labelFemale>
+  <VRE_DorperSheep.lifeStages.0.label>dorper lamb</VRE_DorperSheep.lifeStages.0.label>
+  <VRE_DorperSheep.lifeStages.0.labelPlural>dorper lambs</VRE_DorperSheep.lifeStages.0.labelPlural>
+
+</LanguageData>

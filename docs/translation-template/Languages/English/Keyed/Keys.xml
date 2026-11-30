@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+	<VRE_Alpha>alpha</VRE_Alpha>
+	<VRE_AlphaFighting>{0} and {1} are fighting for the alpha title.</VRE_AlphaFighting>
+	<VRE_ToolGene>Animal gene in this gene tool: "{0}"</VRE_ToolGene>
+	<VRE_CantApply>Can't apply animal gene "{0}" to {1}</VRE_CantApply>
+	<VRE_AnimalDisease>Animal disease: {0}</VRE_AnimalDisease>
+	<VRE_AnimalDiseaseDesc>{0} has acquired an animal disease, {1}. They should be treated as soon as possible.</VRE_AnimalDiseaseDesc>
+	<VRE_AnimalDiseases>Animal illnesses</VRE_AnimalDiseases>
+	<VRE_AnimalDiseasesDesc>Animals affected: {0}. They should be treated as soon as possible.</VRE_AnimalDiseasesDesc>
+	<VRE_OldAge>Old age: {0}</VRE_OldAge>
+	<VRE_OldAgeDesc>{0} is showing signs of old age. Their time may be growing short.</VRE_OldAgeDesc>
+	<VRE_ReassignAnimalPen>Reassign animal pen</VRE_ReassignAnimalPen>
+	<VRE_SurgeryDisableReasonGameteExtracted>gamete extracted recently</VRE_SurgeryDisableReasonGameteExtracted>
+	<VRE_NotACompatibleAnimal>This animal doesn't use the Animal Genes system</VRE_NotACompatibleAnimal>
+	<VRE_OnlyFemale>Only female animals can be selected for gamete implantation</VRE_OnlyFemale>
+	<VRE_DifferentFeratype>Only animals of the same family as the sire of the gamete can be selected</VRE_DifferentFeratype>
+	<VRE_AlreadyPregnant>Pregnant animals can’t be selected for gamete implantation</VRE_AlreadyPregnant>
+	<VRE_YouNeedHelp>You need help</VRE_YouNeedHelp>
+	<VRE_NotEggLayers>Can't extract gametes from egg laying animals</VRE_NotEggLayers>
+	<VRE_NutritionToStore>Nutrition to store</VRE_NutritionToStore>
+	<VRE_TargetNutrition>Target nutrition for this trough. Set to 0 to disable automatic refilling.</VRE_TargetNutrition>
+	<VRE_TroughNutrition>Nutrition: {0} / {1}</VRE_TroughNutrition>
+	<VRE_TroughDisabled>Automatic refilling disabled.</VRE_TroughDisabled>
+	<VRE_TroughRefilling>Refill batch remaining: {0} nutrition.</VRE_TroughRefilling>
+
+	<!-- Stats -->
+
+	<VRE_MilkYieldFactorDetails>Base milk production for this animal is {0} milk. Adjusted by its milk yield factor this will result in {1} milk instead. </VRE_MilkYieldFactorDetails>
+	<VRE_MilkIntervalOffsetDetails>Base milking interval for this animal is {0} days. Adjusted by its milk interval offset this will result in {1} days instead. This value is capped at a minimum of 1 day.</VRE_MilkIntervalOffsetDetails>
+	<VRE_WoolYieldFactorDetails>Base wool production for this animal is {0} {1}. Adjusted by its wool yield factor this will result in {2} {1} instead.</VRE_WoolYieldFactorDetails>
+	<VRE_WoolIntervalFactorDetails>Base shearing interval for this animal is {0} days. Adjusted by its wool interval factor this will result in {1} days instead. This value is capped at a minimum of 1 day.</VRE_WoolIntervalFactorDetails>
+	<VRE_EggIntervalFactorDetails>Egg laying interval for this animal is {0} days. Adjusted by its egg interval factor this will result in {1} days instead.</VRE_EggIntervalFactorDetails>
+	<VRE_EggYieldOffsetDetails>Base egg yield for this animal is {0}-{1} eggs. Adjusted by its egg yield offset this will result in {2}-{3} eggs instead. This value is capped at a minimum of 1 eggs.</VRE_EggYieldOffsetDetails>
+</LanguageData>

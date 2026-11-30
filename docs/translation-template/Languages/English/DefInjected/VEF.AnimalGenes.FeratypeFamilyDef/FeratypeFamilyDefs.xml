@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <VRE_Bovines.label>cows</VRE_Bovines.label>
+  <VRE_Bovines.description>Descended from the great bovines of Old Earth, this family encompasses hardy grazing animals bred for meat, milk, labor, and other useful traits.</VRE_Bovines.description>
+
+  <VRE_Suines.label>pigs</VRE_Suines.label>
+  <VRE_Suines.description>Versatile omnivores prized for their rapid growth and efficient conversion of food into meat, with numerous breeds adapted to different forms of husbandry.</VRE_Suines.description>
+
+  <VRE_Ovines.label>sheep</VRE_Ovines.label>
+  <VRE_Ovines.description>Herding animals traditionally valued for their fiber and meat, selectively bred into breeds ranging from hardy pasture grazers to specialized producers.</VRE_Ovines.description>
+
+  <VRE_Boomalope.label>boomalopes</VRE_Boomalope.label>
+  <VRE_Boomalope.description>Strange, fire-prone livestock descended from engineered animals, selectively bred for their volatile biology and unusual adaptations.</VRE_Boomalope.description>
+
+  <VRE_Goats.label>goats</VRE_Goats.label>
+  <VRE_Goats.description>Hardy, domesticated mammals valued for their milk, their ability to digest tough foliage and a remarkable climbing ability.</VRE_Goats.description>
+
+  <VRE_Horses.label>horses</VRE_Horses.label>
+  <VRE_Horses.description>A family of hardy, hoofed animals valued for their strength, speed, and endurance, serving as reliable mounts and beasts of burden.</VRE_Horses.description>
+
+  <VRE_Alpaca.label>alpacas</VRE_Alpaca.label>
+  <VRE_Alpaca.description>A domesticated species of camelid with dense, luxurious wool and a surprisingly stubborn temperament.</VRE_Alpaca.description>
+
+  <VRE_Camels.label>camels</VRE_Camels.label>
+  <VRE_Camels.description>Hardy pack animals adapted to harsh, arid environments, capable of carrying heavy loads over long distances.</VRE_Camels.description>
+
+  <VRE_Cassowary.label>cassowaries</VRE_Cassowary.label>
+  <VRE_Cassowary.description>Large, flightless birds with powerful legs and a dangerous, dagger-like claw.</VRE_Cassowary.description>
+
+  <VRE_Chickens.label>chickens</VRE_Chickens.label>
+  <VRE_Chickens.description>Common domesticated birds prized for their eggs, meat, and easygoing nature.</VRE_Chickens.description>
+
+  <VRE_Ducks.label>ducks</VRE_Ducks.label>
+  <VRE_Ducks.description>Domesticated waterfowl valued for their eggs, meat, and hardy nature.</VRE_Ducks.description>
+
+  <VRE_Emus.label>emus</VRE_Emus.label>
+  <VRE_Emus.description>Large, flightless birds with long legs and a curious, adaptable nature, but a notorious bad attitude.</VRE_Emus.description>
+
+  <VRE_MegaChickens.label>megachickens</VRE_MegaChickens.label>
+  <VRE_MegaChickens.description>Unusual royal farm birds raised by spoiled royalty as a pet project. These birds simply never stop growing.</VRE_MegaChickens.description>
+
+  <VRE_Ostriches.label>ostriches</VRE_Ostriches.label>
+  <VRE_Ostriches.description>Large, flightless birds prized for their speed, hardiness, and enormous eggs.</VRE_Ostriches.description>
+
+  <VRE_Peacocks.label>peacocks</VRE_Peacocks.label>
+  <VRE_Peacocks.description>Striking birds prized for their colorful plumage and magnificent tail feathers.</VRE_Peacocks.description>
+
+  <VRE_Quail.label>quails</VRE_Quail.label>
+  <VRE_Quail.description>Small, hardy birds valued for their eggs, meat, and prolific breeding.</VRE_Quail.description>
+
+  <VRE_Swan.label>swans</VRE_Swan.label>
+  <VRE_Swan.description>Graceful waterfowl known for their striking plumage, long necks, and strong pair bonds.</VRE_Swan.description>
+
+  <VRE_Goose.label>geese</VRE_Goose.label>
+  <VRE_Goose.description>Hardy, territorial birds known for their loud honking and aggressive defense of their flock.</VRE_Goose.description>
+
+  <VRE_Turkey.label>turkeys</VRE_Turkey.label>
+  <VRE_Turkey.description>Large, hardy birds that forage in groups and use their imposing size to intimidate potential threats.</VRE_Turkey.description>
+
+</LanguageData>
