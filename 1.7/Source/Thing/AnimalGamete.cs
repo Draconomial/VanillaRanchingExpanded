@@ -23,7 +23,7 @@ namespace VanillaRanchingExpanded
         public override void ExposeData()
         {
             base.ExposeData();
-            Scribe_References.Look(ref gameteFather, "gameteFather");
+            Scribe_References.Look(ref gameteFather, "gameteFather",true);
         }
 
       
