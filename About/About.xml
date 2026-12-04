@@ -24,5 +24,8 @@
 		<li>OskarPotocki.VanillaFactionsExpanded.Core</li>
 	</loadAfter>
 	<packageId>vanillaexpanded.ranching</packageId>
-	<description></description>
+	<description>Vanilla Ranching Expanded adds animal genetics and selective breeding, giving you new ways to shape your livestock over generations. Discover feratypes, breeds with distinct strengths and weaknesses, and crossbreed compatible animals to improve milk, wool, eggs, meat or caravan performance. Balance powerful genes with drawbacks to maintain genetic stability, and watch for mutations that could give your next generation an unexpected edge.
+
+The mod introduces new breeds of cows, pigs, sheep and horses, new animal products and ranching traders. Artificial insemination lets you choose breeding partners and preserve prized genetics, while feeding troughs and slaughter protection help you manage your herd. Animal illnesses and alpha fights among bovine males add new challenges, and collies join the colony as trainable companions, with special herding ability.
+</description>
 </ModMetaData>
