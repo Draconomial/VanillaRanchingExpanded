@@ -2,7 +2,7 @@
 <Defs>
 	<VEF.AnimalGenes.FeratypeDef>
 		<defName>VRE_Megachicken</defName>
-		<description>The unusual royal farm bird, the megachicken is raised by spoiled royalty as a pet project. This bird simply never stops growing.</description>
+		<description>Megachickens can master complex tasks and seldom wander off. They take twice as long between clutches and lay one fewer egg per clutch, down to a minimum of one.</description>
 		<feratypeFamily>VRE_MegaChickens</feratypeFamily>
 		<label>megachicken</label>
 		<race>VAERoy_Megachicken</race>

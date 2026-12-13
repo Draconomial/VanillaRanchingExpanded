@@ -2,7 +2,7 @@
 <Defs>
 	<VEF.AnimalGenes.FeratypeDef>
 		<defName>VRE_Camel</defName>
-		<description>A large land mammal adapted to arid environments. Domesticated since ancient times, its wool and leather are both exceptionally good at insulating against the desert heat, and its milk is quite nourishing.</description>
+		<description>Camels typically provide milk, wool and pack transport. Each trait is inherited separately, so even an exceptional pack animal may grow a sparse fleece.</description>
 		<feratypeFamily>VRE_Camels</feratypeFamily>
 		<label>camel</label>
 		<race>AEXP_Camel</race>
@@ -23,7 +23,7 @@
 	</VEF.AnimalGenes.FeratypeDef>
 	<VEF.AnimalGenes.FeratypeDef>
 		<defName>VRE_WildGoose</defName>
-		<description>A non-domesticated grey goose. Compared to their domesticated brethren, which have been selected over thousands of years for larger size, wild geese don't lay as many eggs, and they are renowned for their aggressive temperament.</description>
+		<description>Wild geese naturally lay fewer eggs than domestic geese. Their usual egg yield reflects that slower laying rate, and their wild temperament can make taming difficult.</description>
 		<feratypeFamily>VRE_Goose</feratypeFamily>
 		<label>wild goose</label>
 		<race>AEXP_WildGoose</race>

@@ -2,7 +2,7 @@
 <Defs>
 	<VEF.AnimalGenes.FeratypeDef>
 		<defName>VRE_Cow</defName>
-		<description>The baseliner cow is a large domesticated ungulate that has been selectively bred over millennia to serve as a versatile source of milk, meat, and leather.</description>
+		<description>The common cow sets the baseline for dairy herds. It gives a steady supply of milk without the fast metabolism or poor vitality typical of specialized dairy cows.</description>
 		<feratypeFamily>VRE_Bovines</feratypeFamily>
 		<canBeAlpha>true</canBeAlpha>
 		<label>cow</label>
@@ -22,7 +22,7 @@
 	</VEF.AnimalGenes.FeratypeDef>
 	<VEF.AnimalGenes.FeratypeDef>
 		<defName>VRE_CowAngus</defName>
-		<description>A specialized beef breed prized for its superior meat quality and hardy nature, Angus is an efficient choice for ranchers seeking to maximize beef production.</description>
+		<description>Angus cattle tend to grow large and exceptionally muscular, yielding plenty of beef. They move slowly, wander off easily and leave a filthy pen behind them.</description>
 		<feratypeFamily>VRE_Bovines</feratypeFamily>
 		<canBeAlpha>true</canBeAlpha>
 		<label>angus</label>
@@ -41,7 +41,7 @@
 	</VEF.AnimalGenes.FeratypeDef>
 	<VEF.AnimalGenes.FeratypeDef>
 		<defName>VRE_CowDairy</defName>
-		<description>A highly specialized breed optimized for consistent and high-volume milk production.</description>
+		<description>Dairy cows typically give exceptionally large quantities of milk. They need more feed than ordinary cows and recover more slowly from wounds and illness.</description>
 		<feratypeFamily>VRE_Bovines</feratypeFamily>
 		<canBeAlpha>true</canBeAlpha>
 		<label>dairy cow</label>
@@ -61,7 +61,7 @@
 	</VEF.AnimalGenes.FeratypeDef>
 	<VEF.AnimalGenes.FeratypeDef>
 		<defName>VRE_CowWooly</defName>
-		<description>A specialized breed optimized for consistent wool production, perfect for textile-focused ranches.</description>
+		<description>Wooly cows produce a heavy fleece that regrows quickly after shearing. They give very little milk and need several days between milkings.</description>
 		<feratypeFamily>VRE_Bovines</feratypeFamily>
 		<canBeAlpha>true</canBeAlpha>
 		<label>wooly cow</label>
@@ -82,7 +82,7 @@
 	</VEF.AnimalGenes.FeratypeDef>
 	<VEF.AnimalGenes.FeratypeDef>
 		<defName>VRE_CowJersey</defName>
-		<description>A compact dairy breed optimized for efficient, high-quality milk production.</description>
+		<description>Jerseys are small, easy to handle and clever enough to learn commands. They give plenty of milk, but their unusually fast metabolism gives them a surprising appetite for their size.</description>
 		<feratypeFamily>VRE_Bovines</feratypeFamily>
 		<canBeAlpha>true</canBeAlpha>
 		<label>jersey cow</label>
@@ -102,7 +102,7 @@
 	</VEF.AnimalGenes.FeratypeDef>
 	<VEF.AnimalGenes.FeratypeDef>
 		<defName>VRE_CowZebu</defName>
-		<description>A hardy, spirited breed adapted to hot climates, known for their wild temperament and heat tolerance.</description>
+		<description>Zebu cattle are quick on their feet and need remarkably little feed. Their lean build yields less meat, and their wild temper makes them dangerous to rope.</description>
 		<feratypeFamily>VRE_Bovines</feratypeFamily>
 		<canBeAlpha>true</canBeAlpha>
 		<label>zebu cow</label>
@@ -122,7 +122,7 @@
 	</VEF.AnimalGenes.FeratypeDef>
 	<VEF.AnimalGenes.FeratypeDef>
 		<defName>VRE_Bison</defName>
-		<description>A massive and resilient bovine breed, naturally adapted to harsh environments and valued for its sheer size and resource yield.</description>
+		<description>Bison grow to an enormous size and recover remarkably quickly from injury and illness. They move very slowly and can turn on a handler attempting to rope them.</description>
 		<feratypeFamily>VRE_Bovines</feratypeFamily>
 		<canBeAlpha>true</canBeAlpha>
 		<label>bison</label>
@@ -143,7 +143,7 @@
 	</VEF.AnimalGenes.FeratypeDef>
 	<VEF.AnimalGenes.FeratypeDef>
 		<defName>VRE_Yak</defName>
-		<description>A robust, cold-adapted breed known for its hardiness, useful as both a pack animal and a source of dairy in harsh environments.</description>
+		<description>Yaks tend to be large, hardy and exceptionally docile. They give very little milk, make a mess of their pens and often wander off if given the chance.</description>
 		<feratypeFamily>VRE_Bovines</feratypeFamily>
 		<canBeAlpha>true</canBeAlpha>
 		<label>yak</label>
@@ -164,7 +164,7 @@
 	</VEF.AnimalGenes.FeratypeDef>
 	<VEF.AnimalGenes.FeratypeDef>
 		<defName>VRE_Muffalo</defName>
-		<description>A large, hardy, blue-furred herd animal optimized for cold environments and heavy transport.</description>
+		<description>Muffalo tend to grow large and produce thick wool that regrows quickly after shearing. They give little milk, need longer between milkings and are prone to wandering off.</description>
 		<feratypeFamily>VRE_Bovines</feratypeFamily>
 		<canBeAlpha>true</canBeAlpha>
 		<label>muffalo</label>
