@@ -2,7 +2,7 @@
 <Defs>
 	<VEF.AnimalGenes.FeratypeDef>
 		<defName>VRE_Pig</defName>
-		<description>The common pig sets the baseline for litter size and bacon yield. It typically produces larger litters than a Berkshire while eating less and yielding less bacon.</description>
+		<description>The baseliner pig is a sturdy, omnivorous farm animal known for its adaptability and efficiency as a meat source.</description>
 		<feratypeFamily>VRE_Suines</feratypeFamily>
 		<label>pig</label>
 		<race>Pig</race>
@@ -23,7 +23,7 @@
 	
 	<VEF.AnimalGenes.FeratypeDef>
 		<defName>VRE_WildPig</defName>
-		<description>Wild pigs tend to be small, exceptionally quick and remarkably resilient on little food. They are difficult to tame, rarely bear more than one piglet at a time and yield very little bacon.</description>
+		<description>The wild boar is a fast, highly feral ancestor of the domestic pig. Adapted for survival with a highly efficient metabolism and perfect vitality, it is an incredibly tough animal.</description>
 		<feratypeFamily>VRE_Suines</feratypeFamily>
 		<label>wild pig</label>
 		<race>WildBoar</race>
@@ -44,7 +44,7 @@
 	
 	<VEF.AnimalGenes.FeratypeDef>
 		<defName>VRE_IberianPig</defName>
-		<description>Iberian pigs need remarkably little feed and yield an ordinary amount of bacon. They tend to resist handling and rarely bear more than one piglet at a time.</description>
+		<description>The Iberian pig is an excellent forager with a slightly untamed streak, requiring minimal upkeep at the cost of smaller litters.</description>
 		<feratypeFamily>VRE_Suines</feratypeFamily>
 		<label>iberian pig</label>
 		<race>VRE_IberianPig</race>
@@ -65,7 +65,7 @@
 	
 	<VEF.AnimalGenes.FeratypeDef>
 		<defName>VRE_DurocPig</defName>
-		<description>Durocs tend to be large, muscular and quick to recover from injury. They yield plenty of meat, but keeping their troughs full and their pens clean takes work.</description>
+		<description>The Duroc is an agricultural heavyweight. Bred for resilience and rapid muscle growth, this pig eats voraciously to support its large frame and excellent meat yield, though it generates more filth than average.</description>
 		<feratypeFamily>VRE_Suines</feratypeFamily>
 		<label>duroc pig</label>
 		<race>VRE_DurocPig</race>
@@ -86,7 +86,7 @@
 	
 	<VEF.AnimalGenes.FeratypeDef>
 		<defName>VRE_BerkshirePig</defName>
-		<description>Berkshires yield exceptional amounts of bacon and tend to be tidy and easy to handle. They move slowly, eat voraciously and rarely bear more than one piglet at a time.</description>
+		<description>The Berkshire is a luxury animal. It features a ravenous metabolism needed to build its signature fat marbling, resulting in an unmatched bacon yield. Kept as a prized heritage breed, it is remarkably clean and compliant, though it moves slowly and produces scant litters.</description>
 		<feratypeFamily>VRE_Suines</feratypeFamily>
 		<label>berkshire pig</label>
 		<race>VRE_BerkshirePig</race>

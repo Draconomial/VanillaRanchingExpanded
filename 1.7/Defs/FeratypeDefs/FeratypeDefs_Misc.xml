@@ -2,7 +2,7 @@
 <Defs>
 	<VEF.AnimalGenes.FeratypeDef>
 		<defName>VRE_Alpaca</defName>
-		<description>Alpacas usually produce a moderate fleece of soft wool. Thick-fleeced lines yield more at each shearing and are ready to shear again sooner.</description>
+		<description>A medium-sized ungulate closely related to the llama, the alpaca is usually raised for its remarkably soft and insulating wool.</description>
 		<feratypeFamily>VRE_Alpaca</feratypeFamily>
 		<label>alpaca</label>
 		<race>Alpaca</race>
@@ -21,7 +21,7 @@
 	</VEF.AnimalGenes.FeratypeDef>
 	<VEF.AnimalGenes.FeratypeDef>
 		<defName>VRE_Cassowary</defName>
-		<description>Cassowaries retain their naturally aggressive temperament. A more docile bloodline is easier to tame, while a higher egg yield shortens the wait between clutches.</description>
+		<description>A large flightless bird with brightly-colored feathers.</description>
 		<feratypeFamily>VRE_Cassowary</feratypeFamily>
 		<label>cassowary</label>
 		<race>Cassowary</race>
@@ -40,7 +40,7 @@
 	</VEF.AnimalGenes.FeratypeDef>
 	<VEF.AnimalGenes.FeratypeDef>
 		<defName>VRE_Chicken</defName>
-		<description>In chickens, egg yield affects both the time between clutches and the number of eggs laid at once. Hens from the most productive lines lay more often and add an extra egg to each clutch.</description>
+		<description>The most traditional farm bird, the chicken is raised for its eggs and meat.</description>
 		<feratypeFamily>VRE_Chickens</feratypeFamily>
 		<label>chicken</label>
 		<race>Chicken</race>
@@ -59,7 +59,7 @@
 	</VEF.AnimalGenes.FeratypeDef>
 	<VEF.AnimalGenes.FeratypeDef>
 		<defName>VRE_Dromedary</defName>
-		<description>Dromedaries typically balance milk production with pack work. Milk yield and carrying capacity are separate traits, so a strong pack animal may give very little milk.</description>
+		<description>A large land mammal adapted to arid environments. Domesticated since ancient times, its leather is exceptionally good at insulating against the desert heat, and its milk is quite nourishing.</description>
 		<feratypeFamily>VRE_Camels</feratypeFamily>
 		<label>dromedary</label>
 		<race>Dromedary</race>
@@ -79,7 +79,7 @@
 	</VEF.AnimalGenes.FeratypeDef>
 	<VEF.AnimalGenes.FeratypeDef>
 		<defName>VRE_Duck</defName>
-		<description>Ducks naturally lay at long intervals. Their usual egg yield leaves that interval unchanged, while more productive bloodlines lay more often.</description>
+		<description>A very common type of farm bird, also appearing in the wild, the duck is raised for its delicious meat.</description>
 		<feratypeFamily>VRE_Ducks</feratypeFamily>
 		<label>duck</label>
 		<race>Duck</race>
@@ -98,7 +98,7 @@
 	</VEF.AnimalGenes.FeratypeDef>
 	<VEF.AnimalGenes.FeratypeDef>
 		<defName>VRE_Emu</defName>
-		<description>Emus typically retain their natural speed and temper. A calmer disposition makes them easier to handle, while egg yield determines how often they lay.</description>
+		<description>A large, flightless bird with long legs and a curious, adaptable nature, but a notorious bad attitude.</description>
 		<feratypeFamily>VRE_Emus</feratypeFamily>
 		<label>emu</label>
 		<race>Emu</race>
@@ -117,7 +117,7 @@
 	</VEF.AnimalGenes.FeratypeDef>
 	<VEF.AnimalGenes.FeratypeDef>
 		<defName>VRE_Goat</defName>
-		<description>Goats typically give a steady supply of milk. In low-yielding lines, each milking fills less of the bucket and the wait for the next one is longer.</description>
+		<description>Naturally curious about the world, goats are among the friendliest domesticated creature bred by mankind.</description>
 		<feratypeFamily>VRE_Goats</feratypeFamily>
 		<label>goat</label>
 		<race>Goat</race>
@@ -136,7 +136,7 @@
 	</VEF.AnimalGenes.FeratypeDef>
 	<VEF.AnimalGenes.FeratypeDef>
 		<defName>VRE_Ostrich</defName>
-		<description>Ostriches retain their natural speed and lay large eggs. Egg yield affects how often they lay and how many eggs they lay at once, leaving egg size unchanged.</description>
+		<description>The largest unmodified bird species, ostriches are known for their fast run, huge eggs, and powerful kick.</description>
 		<feratypeFamily>VRE_Ostriches</feratypeFamily>
 		<label>ostrich</label>
 		<race>Ostrich</race>
@@ -155,7 +155,7 @@
 	</VEF.AnimalGenes.FeratypeDef>
 	<VEF.AnimalGenes.FeratypeDef>
 		<defName>VRE_Goose</defName>
-		<description>Domestic geese typically lay at their usual rate. Egg yield and build vary independently, so the best layers need not be the meatiest birds.</description>
+		<description>A domesticated bird kept by humans as poultry for their eggs and meat.</description>
 		<feratypeFamily>VRE_Goose</feratypeFamily>
 		<label>goose</label>
 		<race>Goose</race>
@@ -174,7 +174,7 @@
 	</VEF.AnimalGenes.FeratypeDef>
 	<VEF.AnimalGenes.FeratypeDef>
 		<defName>VRE_Turkey</defName>
-		<description>A turkey bred for a heavier build yields more meat at the same size. Egg yield is a separate trait, so a good meat bird can also be a good layer.</description>
+		<description>A short, fat, flightless bird known for its hilarious 'gobbling' call. It has been long domesticated, but also lives in the wild.</description>
 		<feratypeFamily>VRE_Turkey</feratypeFamily>
 		<label>turkey</label>
 		<race>Turkey</race>
@@ -193,7 +193,7 @@
 	</VEF.AnimalGenes.FeratypeDef>
 	<VEF.AnimalGenes.FeratypeDef>
 		<defName>VRE_Boomalope</defName>
-		<description>In boomalopes, the milk yield gene governs chemfuel production. Most give a regular supply, while low-yielding animals produce less fuel and take longer to replenish it.</description>
+		<description>Engineered for chemicals production, the boomalope grows a large sac of volatile chemicals on its back.</description>
 		<feratypeFamily>VRE_Boomalope</feratypeFamily>
 		<label>boomalope</label>
 		<race>Boomalope</race>

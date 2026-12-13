@@ -2,7 +2,7 @@
 <Defs>
 	<VEF.AnimalGenes.FeratypeDef>
 		<defName>VRE_Muskox</defName>
-		<description>Muskoxen recover well from injury and grow a heavy fleece that soon returns after shearing. They move slowly, foul their pens readily and can be difficult to handle.</description>
+		<description>A shaggy, cold-hardy mammal prized for its thick, protective wool and resilient nature in freezing environments.</description>
 		<feratypeFamily>VRE_Bovines</feratypeFamily>
 		<canBeAlpha>true</canBeAlpha>
 		<label>muskox</label>
@@ -22,7 +22,7 @@
 	</VEF.AnimalGenes.FeratypeDef>
 	<VEF.AnimalGenes.FeratypeDef>
 		<defName>VRE_Peacock</defName>
-		<description>A peahen's laying rate and her willingness to tolerate a handler are separate traits. Breeders can select for more frequent clutches as well as a gentler disposition.</description>
+		<description>Large birds with extravagant plumage. Male peacocks use their tail feathers in elaborate courtship displays.</description>
 		<feratypeFamily>VRE_Peacocks</feratypeFamily>
 		<label>peacock</label>
 		<race>Peacock</race>
@@ -41,7 +41,7 @@
 	</VEF.AnimalGenes.FeratypeDef>
 	<VEF.AnimalGenes.FeratypeDef>
 		<defName>VRE_Quail</defName>
-		<description>Quail from the most productive lines lay more often and add an egg to each clutch. Poor layers may take twice as long between clutches.</description>
+		<description>Small plump ground-dwelling birds with a distinctive plume.</description>
 		<feratypeFamily>VRE_Quail</feratypeFamily>
 		<label>quail</label>
 		<race>Quail</race>
@@ -60,7 +60,7 @@
 	</VEF.AnimalGenes.FeratypeDef>
 	<VEF.AnimalGenes.FeratypeDef>
 		<defName>VRE_Swan</defName>
-		<description>Swans can be fierce even with an average wildness gene. More docile lines are easier to tame and less likely to turn on a handler.</description>
+		<description>Large graceful waterfowl known for their beauty, and their surprising ferocity.</description>
 		<feratypeFamily>VRE_Swan</feratypeFamily>
 		<label>swan</label>
 		<race>Swan</race>

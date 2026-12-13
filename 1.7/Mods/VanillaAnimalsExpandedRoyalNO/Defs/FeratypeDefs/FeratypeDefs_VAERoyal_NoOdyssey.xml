@@ -2,7 +2,7 @@
 <Defs>
 	<VEF.AnimalGenes.FeratypeDef>
 		<defName>VRE_Peacock</defName>
-		<description>Royal peafowl typically have ordinary egg production despite their unusual psychic abilities. Higher egg yield lets peahens lay more often.</description>
+		<description>Beautiful, majestic royal birds genetically altered to be able to bestow psychic energy onto people they nuzzle.</description>
 		<feratypeFamily>VRE_Peacocks</feratypeFamily>
 		<label>peacock</label>
 		<race>VAERoy_Peacock</race>
@@ -21,7 +21,7 @@
 	</VEF.AnimalGenes.FeratypeDef>
 	<VEF.AnimalGenes.FeratypeDef>
 		<defName>VRE_Quail</defName>
-		<description>Royal quail typically have an ordinary build and egg yield. Heavier lines provide more of their prized meat, while better layers produce clutches more often.</description>
+		<description>Royal poultry bred specifically for human consumption, quail meat is one of a kind, with a taste so succulent it turns any meal into a lavish meal.</description>
 		<feratypeFamily>VRE_Quail</feratypeFamily>
 		<label>quail</label>
 		<race>VAERoy_Quail</race>
@@ -40,7 +40,7 @@
 	</VEF.AnimalGenes.FeratypeDef>
 	<VEF.AnimalGenes.FeratypeDef>
 		<defName>VRE_Swan</defName>
-		<description>Royal swans typically lay at the usual rate for their kind. Wildness affects how readily they take to a handler, while egg yield governs the interval between clutches.</description>
+		<description>One of the largest birds capable of flying, swans are often kept by royalty due to the beautiful nests of flowers they build for themselves.</description>
 		<feratypeFamily>VRE_Swan</feratypeFamily>
 		<label>swan</label>
 		<race>VAERoy_Swan</race>

@@ -2,7 +2,7 @@
 <Defs>
 	<VEF.AnimalGenes.FeratypeDef>
 		<defName>VRE_Sheep</defName>
-		<description>Common sheep grow a moderate fleece and have an average build. They yield less wool than merinos but carry more meat and recover more readily from injury.</description>
+		<description>The baseliner sheep is a relatively small domesticated herbivore, usually with yellowish wool and medium sized horns.</description>
 		<feratypeFamily>VRE_Ovines</feratypeFamily>
 		<label>sheep</label>
 		<race>Sheep</race>
@@ -22,7 +22,7 @@
 	
 	<VEF.AnimalGenes.FeratypeDef>
 		<defName>VRE_MerinoSheep</defName>
-		<description>Merinos are exceptionally docile and grow a heavy fleece that quickly returns after shearing. Under all that wool is a slow, frail animal with very little meat on its bones.</description>
+		<description>The merino sheep is a highly specialized breed of domesticated herbivore. Bred selectively over generations for maximum fleece production, it sacrifices muscle mass, speed, and vitality to support its luxuriant wool growth, becoming completely docile in the process.</description>
 		<feratypeFamily>VRE_Ovines</feratypeFamily>
 		<label>merino sheep</label>
 		<race>VRE_MerinoSheep</race>
@@ -42,7 +42,7 @@
 	
 	<VEF.AnimalGenes.FeratypeDef>
 		<defName>VRE_DorperSheep</defName>
-		<description>Dorpers grow large and exceptionally muscular, yielding plenty of meat. They move slowly, eat voraciously and produce no harvestable wool.</description>
+		<description>The dorper sheep is a heavy-set hair sheep specialized for maximum meat yield. Its dense muscle mass requires a rapid metabolism to sustain, and its bulky frame makes it slightly slower than a baseline sheep. It does not produce wool.</description>
 		<feratypeFamily>VRE_Ovines</feratypeFamily>
 		<label>dorper sheep</label>
 		<race>VRE_DorperSheep</race>
@@ -62,7 +62,7 @@
 	
 	<VEF.AnimalGenes.FeratypeDef>
 		<defName>VRE_DairySheep</defName>
-		<description>Dairy sheep tend to grow large and give plentiful milk while producing an ordinary fleece. They need extra feed and recover slowly from injury and illness.</description>
+		<description>The dairy sheep is a large domestic herbivore optimized for milk production. While it provides an abundant supply of milk and a standard yield of wool, its specialized breeding has compromised its vitality, leaving it somewhat frail and requiring a steady diet to fuel its fast metabolism.</description>
 		<feratypeFamily>VRE_Ovines</feratypeFamily>
 		<label>dairy sheep</label>
 		<race>VRE_DairySheep</race>
@@ -83,7 +83,7 @@
 	
 	<VEF.AnimalGenes.FeratypeDef>
 		<defName>VRE_ShaggySheep</defName>
-		<description>Shaggy sheep tend to be large, hardy and well muscled, though slow on their feet. Their tangled fleece collects filth readily but yields little wool and grows back slowly.</description>
+		<description>A large, bulky species of sheep with a dirt-gathering dreadlocked fleece. It sacrifices speed and cleanliness to yield a sparse but highly durable rough wool and abundant meat.</description>
 		<feratypeFamily>VRE_Ovines</feratypeFamily>
 		<label>shaggy sheep</label>
 		<race>VRE_ShaggySheep</race>
